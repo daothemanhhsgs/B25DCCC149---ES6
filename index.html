@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Catalog - ES6</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>TechStore — Danh sách sản phẩm</h1>
+    <div class="cart-badge">Giỏ hàng: <span id="cart-count">0</span> sản phẩm</div>
+  </header>
+
+  <main class="container">
+    <section class="catalog-section">
+      <h2>Sản phẩm nổi bật</h2>
+      <div id="product-list" class="product-grid"></div>
+    </section>
+
+    <aside class="cart-section">
+      <h2>Giỏ hàng của bạn</h2>
+      <div id="cart-items" class="cart-items">
+        <p class="empty-msg">Chưa có sản phẩm nào trong giỏ.</p>
+      </div>
+
+      <div class="cart-footer">
+        <div class="total-row">
+          <span>Tổng cộng:</span>
+          <strong id="cart-total">0 VNĐ</strong>
+        </div>
+        <button id="checkout-btn" class="btn-checkout">Đặt hàng ngay</button>
+        <div id="order-status" class="order-status"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
